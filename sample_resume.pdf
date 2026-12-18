@@ -1,0 +1,86 @@
+%PDF-1.4
+1 0 obj
+<< /Type /Catalog /Pages 2 0 R >>
+endobj
+2 0 obj
+<< /Type /Pages /Kids [3 0 R] /Count 1 >>
+endobj
+3 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 612 842] /Resources << /Font << /F1 4 0 R >> >> /Contents 5 0 R >>
+endobj
+4 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica >>
+endobj
+5 0 obj
+<< /Length 1121 >>
+stream
+BT
+/F1 10 Tf
+50 790 Td
+13 TL
+(Alex Morgan | Data Analyst) Tj
+T*
+(alex.morgan@example.com | Portfolio: example.com/alex) Tj
+T*
+() Tj
+T*
+(SUMMARY) Tj
+T*
+(Data analyst with a Master's degree in Data Science and experience turning product) Tj
+T*
+(and operations data into practical recommendations. Skilled in Python, SQL,) Tj
+T*
+(statistics, and dashboarding.) Tj
+T*
+() Tj
+T*
+(SKILLS) Tj
+T*
+(Python, SQL, Pandas, NumPy, Excel, Power BI, Tableau, PostgreSQL, Git, data) Tj
+T*
+(visualization, statistical analysis, A/B testing.) Tj
+T*
+() Tj
+T*
+(PROJECTS) Tj
+T*
+(Customer Retention Analysis | Python, Pandas, SQL) Tj
+T*
+(Cleaned and joined customer activity tables containing 120,000 records. Built a) Tj
+T*
+(cohort analysis that helped the team identify a retention drop in the first 30) Tj
+T*
+(days.) Tj
+T*
+() Tj
+T*
+(Product Experiment Dashboard | Power BI, SQL) Tj
+T*
+(Created a Power BI dashboard for weekly experiment metrics and documented) Tj
+T*
+(definitions for product stakeholders. Used A/B testing results to compare two) Tj
+T*
+(onboarding flows.) Tj
+T*
+() Tj
+T*
+(EDUCATION) Tj
+T*
+(MCA, Data Science | 2024) Tj
+T*
+ET
+endstream
+endobj
+xref
+0 6
+0000000000 65535 f 
+0000000009 00000 n 
+0000000058 00000 n 
+0000000115 00000 n 
+0000000241 00000 n 
+0000000311 00000 n 
+trailer
+<< /Size 6 /Root 1 0 R >>
+startxref
+1484
+%%EOF

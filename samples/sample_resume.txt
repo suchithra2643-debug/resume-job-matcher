@@ -1,0 +1,18 @@
+Alex Morgan | Data Analyst
+alex.morgan@example.com | Portfolio: example.com/alex
+
+SUMMARY
+Data analyst with a Master's degree in Data Science and experience turning product and operations data into practical recommendations. Skilled in Python, SQL, statistics, and dashboarding.
+
+SKILLS
+Python, SQL, Pandas, NumPy, Excel, Power BI, Tableau, PostgreSQL, Git, data visualization, statistical analysis, A/B testing.
+
+PROJECTS
+Customer Retention Analysis | Python, Pandas, SQL
+Cleaned and joined customer activity tables containing 120,000 records. Built a cohort analysis that helped the team identify a retention drop in the first 30 days.
+
+Product Experiment Dashboard | Power BI, SQL
+Created a Power BI dashboard for weekly experiment metrics and documented definitions for product stakeholders. Used A/B testing results to compare two onboarding flows.
+
+EDUCATION
+MCA, Data Science | 2024

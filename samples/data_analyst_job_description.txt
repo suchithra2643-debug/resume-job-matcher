@@ -1,0 +1,15 @@
+Data Analyst
+
+We are looking for a curious Data Analyst to turn business data into clear recommendations. You will work with product and operations teams to define metrics, analyze trends, and communicate findings.
+
+Responsibilities
+- Query and clean datasets using SQL and Python.
+- Use Pandas and Excel for analysis and data quality checks.
+- Build dashboards in Power BI or Tableau and explain results to stakeholders.
+- Apply statistical analysis and A/B testing to evaluate product changes.
+- Document reusable analysis and collaborate through Git.
+
+Requirements
+- Experience with SQL, Python, Pandas, statistics, and data visualization.
+- Familiarity with Power BI or Tableau, PostgreSQL, and Git.
+- Strong written communication and problem-solving skills.
